@@ -6,6 +6,9 @@ I'm a...
 - Human (I think)
 - Windows hater
 - he/him
+
 Not "settling on one career"
+
 Chicago time (CST/CDT)
+
 I own **19** plushies
