@@ -7,5 +7,7 @@ I'm a...
 - Windows hater
 - he/him
 Not "settling on one career"
+
 Chicago time (CST/CDT)
+
 I own **19** plushies
